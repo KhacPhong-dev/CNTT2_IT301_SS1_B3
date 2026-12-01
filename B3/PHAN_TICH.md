@@ -7,10 +7,10 @@
 | 0 | 0 | DH3001 và DH3001 | So với chính nó |
 | 0 | 2 | DH3001 và DH3003 | Đúng |
 | 1 | 1 | DH3002 và DH3002 | So với chính nó |
-| 2 | 0 | DH3003 và DH3001 | Đếm hai lần (trùng với cặp 0, 2) |
+| 2 | 0 | DH3003 và DH3001 | Đếm hai lần |
 | 2 | 2 | DH3003 và DH3003 | So với chính nó |
 | 3 | 3 | DH3004 và DH3004 | So với chính nó |
-| 4 | 1 | DH3005 và DH3002 | Đúng (có mặt trong kết quả 7 cặp của đề khi vòng ngoài chạy tới i = 4; còn code gốc để `range(n-1)` nên dừng ở i = 3) |
+| 4 | 1 | DH3005 và DH3002 | Đúng  |
 
 Các cặp tự so một đơn với chính nó là `(0, 0)`, `(1, 1)`, `(2, 2)`, `(3, 3)`. Cặp bị đếm lặp hai lần là `(0, 2)` và `(2, 0)`.
 
